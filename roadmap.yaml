@@ -4,7 +4,8 @@
 #
 # The status is planned, in-progress or done. The first pull request of a slice sets in-progress,
 # and the pull request that finishes the slice in this repository sets done.
-# A slice that does not touch this repository is left out.slices:
+# A slice that does not touch this repository is left out.
+slices:
   "10":
     status: planned
     summary: "starter templates for generators, for the JVM and Dart"
